@@ -24,7 +24,7 @@
 - `C`, `C++`, `Python`, `Assembly`
 
 ### 🔷 Web Development
-- `HTML`, `CSS`, `JavaScript`, `React.js`
+- `HTML`, `CSS`, `JavaScript`, `React.js`,`Node.js`,`Tailwindcss`,`MongoDB`,`express.js`
 
 ### 🔷 Databases & Systems
 - `SQL` (Oracle)
