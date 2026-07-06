@@ -10,9 +10,9 @@
 ## 🧠 About Me
 
 - 📍 From: **Morocco**
-- 🎓 3rd-year student in **Computer Science and Artificial Intelligence**
-- 🎯 Age: **21 years old**
-- 💡 Passionate about **programming, AI, and mathematics**
+- 🎓 **Computer Science and Artificial Intelligence graduate**
+- 🎯 Age: **22 years old**
+- 💡 Passionate about **programming, AI, cybersecurity, and mathematics**
 - 🧠 Always learning and improving
 - ⚽ I enjoy **sports**, especially football, and value **teamwork** and **self-development**
 
@@ -24,11 +24,14 @@
 - `C`, `C++`, `Python`, `Assembly`
 
 ### 🔷 Web Development
-- `HTML`, `CSS`, `JavaScript`, `React.js`,`Node.js`,`Tailwindcss`,`MongoDB`,`express.js`
+- `HTML`, `CSS`, `JavaScript`, `React.js`,`Node.js`,`Tailwindcss`,`MongoDB`,`express.js`,`PHP`,
 
 ### 🔷 Databases & Systems
 - `SQL` (Oracle)
 - `Linux`, Shell scripting
+- `Cryptographie`
+- `Testing`, Burp suite
+
 
 ### 🔷 Computer Science Topics
 - Data Structures & Algorithms
