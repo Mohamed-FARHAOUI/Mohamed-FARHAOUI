@@ -1,5 +1,5 @@
 <h1 align="left">👋 Hello! I'm Farhaoui Mohamed</h1>
-<h3 align="left">🎓 Computer Science & Artificial Intelligence Student (3rd Year)</h3>
+<h3 align="left">🎓 Computer Science & Artificial Intelligence graduate</h3>
 
 <p align="left">
   <a href="https://github.com/farhaoui-mohamed">
